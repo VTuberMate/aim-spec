@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "node_original",
+      "type": "track",
+      "track_id": "original"
+    },
+    {
+      "id": "node_tuned",
+      "type": "derived_track",
+      "track_id": "tuned",
+      "derived_from": [
+        "node_original"
+      ],
+      "model": "demo-model",
+      "model_version": "0.1"
+    }
+  ],
+  "edges": [
+    {
+      "from": "node_original",
+      "to": "node_tuned",
+      "kind": "derived_from"
+    }
+  ]
+}

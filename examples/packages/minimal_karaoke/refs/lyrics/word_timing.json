@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "timebase": "ms",
+  "target_track_id": "lead",
+  "words": [
+    {
+      "word_id": "word_1",
+      "line_id": "line_1",
+      "start_ms": 0,
+      "end_ms": 1000,
+      "text": "la"
+    }
+  ]
+}

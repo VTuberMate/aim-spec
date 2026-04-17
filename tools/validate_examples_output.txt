@@ -1,0 +1,4 @@
+OK: minimal_ai_editable
+OK: minimal_karaoke
+OK: minimal_multitrack
+OK: minimal_web_streaming

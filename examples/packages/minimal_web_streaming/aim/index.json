@@ -1,0 +1,9 @@
+{
+  "manifest_version": "1.19.2",
+  "title": "Minimal Web Streaming Example",
+  "duration_ms": 800,
+  "track_count": 1,
+  "capabilities": [
+    "web_streaming"
+  ]
+}

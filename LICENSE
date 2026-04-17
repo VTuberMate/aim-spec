@@ -1,0 +1,9 @@
+AIM repository licensing summary
+
+This repository uses a split-license model.
+
+- Specification text and most prose documentation: CC BY 4.0
+- Code, scripts, implementation helpers, and example AIM packages: Apache-2.0
+
+See `LICENSES.md` for the repository-wide licensing map.
+See `LICENSE-CC-BY-4.0.txt` and `LICENSE-Apache-2.0.txt` for the full license texts.

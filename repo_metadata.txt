@@ -1,0 +1,3 @@
+Suggested GitHub repository name: aim-spec
+Suggested short description: Open specification for media engineering packages supporting scorable karaoke, AI-editable audio, and WEB multi-track playback.
+Suggested topics: aim, audio, specification, karaoke, multitrack, metadata, package-format, media-engineering, interoperability

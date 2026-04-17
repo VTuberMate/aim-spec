@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "timebase": "ms",
+  "target_track_id": "lead",
+  "frame_hz": 100.0,
+  "f0": [
+    {
+      "t_ms": 0,
+      "hz": 261.63,
+      "voiced": true,
+      "confidence": 1.0
+    },
+    {
+      "t_ms": 10,
+      "hz": 261.63,
+      "voiced": true,
+      "confidence": 1.0
+    },
+    {
+      "t_ms": 20,
+      "hz": 261.63,
+      "voiced": true,
+      "confidence": 1.0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "format": "aim",
+  "magic": "AIMPKG1",
+  "version": "1.19.2",
+  "package": {
+    "package_id": "example.minimal_web_streaming",
+    "created_at": "2026-04-17T00:00:00Z",
+    "generator": "AIM spec release kit examples 1.0"
+  },
+  "media": {
+    "duration_ms": 800,
+    "sample_rate": 16000,
+    "channels": 1,
+    "alignment_ref": "package_start"
+  },
+  "tracks": [
+    {
+      "track_id": "mix",
+      "label": "Preview Mix",
+      "role": "custom",
+      "playback_role": "default_mix",
+      "archive_path": "tracks/mix/audio.wav",
+      "content_type": "audio/wav",
+      "size_bytes": 25644,
+      "sample_rate": 16000,
+      "channels": 1,
+      "duration_ms": 800,
+      "preview_path": "tracks/mix/preview.wav",
+      "preview_content_type": "audio/wav",
+      "flags": {
+        "web_preview": true
+      }
+    }
+  ],
+  "assets": [],
+  "refs": {},
+  "edits": {},
+  "web": {
+    "has_track_previews": true,
+    "streaming_hint": "progressive",
+    "index_authority": "manifest"
+  },
+  "capabilities": [
+    "web_streaming"
+  ],
+  "integrity": {},
+  "compatibility": {}
+}

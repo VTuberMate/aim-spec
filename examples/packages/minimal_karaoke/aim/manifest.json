@@ -1,0 +1,54 @@
+{
+  "format": "aim",
+  "magic": "AIMPKG1",
+  "version": "1.19.2",
+  "package": {
+    "package_id": "example.minimal_karaoke",
+    "created_at": "2026-04-17T00:00:00Z",
+    "generator": "AIM spec release kit examples 1.0"
+  },
+  "media": {
+    "duration_ms": 1000,
+    "sample_rate": 16000,
+    "channels": 1,
+    "alignment_ref": "package_start",
+    "score_target_track_id": "lead"
+  },
+  "tracks": [
+    {
+      "track_id": "lead",
+      "label": "Lead Vocal",
+      "role": "lead_vocal",
+      "playback_role": "score_target",
+      "archive_path": "tracks/lead/audio.wav",
+      "content_type": "audio/wav",
+      "size_bytes": 32044,
+      "sample_rate": 16000,
+      "channels": 1,
+      "duration_ms": 1000,
+      "flags": {
+        "score_reference": true
+      }
+    }
+  ],
+  "assets": [],
+  "refs": {
+    "lyrics": {
+      "target_track_id": "lead",
+      "line_timing_path": "refs/lyrics/line_timing.json",
+      "word_timing_path": "refs/lyrics/word_timing.json"
+    },
+    "scoring": {
+      "target_track_id": "lead",
+      "score_map_path": "refs/scoring/score_map.json",
+      "pitch_ref_path": "refs/scoring/pitch_ref.json"
+    }
+  },
+  "edits": {},
+  "web": {},
+  "capabilities": [
+    "karaoke_scoring"
+  ],
+  "integrity": {},
+  "compatibility": {}
+}

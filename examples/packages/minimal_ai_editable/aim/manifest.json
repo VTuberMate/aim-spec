@@ -1,0 +1,62 @@
+{
+  "format": "aim",
+  "magic": "AIMPKG1",
+  "version": "1.19.2",
+  "package": {
+    "package_id": "example.minimal_ai_editable",
+    "created_at": "2026-04-17T00:00:00Z",
+    "generator": "AIM spec release kit examples 1.0"
+  },
+  "media": {
+    "duration_ms": 700,
+    "sample_rate": 16000,
+    "channels": 1,
+    "alignment_ref": "package_start"
+  },
+  "tracks": [
+    {
+      "track_id": "original",
+      "label": "Original",
+      "role": "lead_vocal",
+      "playback_role": "lead",
+      "archive_path": "tracks/original/audio.wav",
+      "content_type": "audio/wav",
+      "size_bytes": 22444,
+      "sample_rate": 16000,
+      "channels": 1,
+      "duration_ms": 700,
+      "flags": {
+        "editable": true
+      }
+    },
+    {
+      "track_id": "tuned",
+      "label": "Tuned",
+      "role": "lead_vocal",
+      "playback_role": "lead",
+      "archive_path": "tracks/tuned/audio.wav",
+      "content_type": "audio/wav",
+      "size_bytes": 22444,
+      "sample_rate": 16000,
+      "channels": 1,
+      "duration_ms": 700,
+      "derived_from": [
+        "node_original"
+      ],
+      "flags": {
+        "editable": true
+      }
+    }
+  ],
+  "assets": [],
+  "refs": {},
+  "edits": {
+    "edit_graph_path": "edits/edit_graph.json"
+  },
+  "web": {},
+  "capabilities": [
+    "ai_editable"
+  ],
+  "integrity": {},
+  "compatibility": {}
+}
