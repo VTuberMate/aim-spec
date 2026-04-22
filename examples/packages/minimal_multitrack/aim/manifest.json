@@ -1,17 +1,20 @@
 {
   "format": "aim",
   "magic": "AIMPKG1",
-  "version": "1.19.2",
+  "version": "1.20.0",
   "package": {
     "package_id": "example.minimal_multitrack",
-    "created_at": "2026-04-17T00:00:00Z",
-    "generator": "AIM spec release kit examples 1.0"
+    "title": "Minimal Multitrack",
+    "primary_artist": "AIM Examples",
+    "created_at": "2026-04-22T00:00:00Z",
+    "generator": "AIM 1.20.0 repo examples"
   },
   "media": {
     "duration_ms": 600,
     "sample_rate": 16000,
     "channels": 1,
-    "alignment_ref": "package_start"
+    "alignment_ref": "package_start",
+    "preview_mix_path": "preview/mix_preview.wav"
   },
   "tracks": [
     {
@@ -20,6 +23,7 @@
       "role": "custom",
       "playback_role": "default_mix",
       "archive_path": "tracks/mix/audio.wav",
+      "preview_path": "preview/mix_preview.wav",
       "content_type": "audio/wav",
       "size_bytes": 19244,
       "sample_rate": 16000,
@@ -31,6 +35,10 @@
   "refs": {},
   "edits": {},
   "web": {},
+  "rights": {},
+  "profiles": [
+    "aim.consumer_delivery.v1"
+  ],
   "capabilities": [],
   "integrity": {},
   "compatibility": {}

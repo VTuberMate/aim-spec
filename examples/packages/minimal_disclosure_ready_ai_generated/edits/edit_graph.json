@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "n_ai_mix",
+      "type": "ai_generated",
+      "track_id": "mix",
+      "is_training_input": false,
+      "process": {
+        "kind": "import",
+        "tool": "suno-to-aim",
+        "tool_version": "0.1.0",
+        "model": "example-gen-model",
+        "model_version": "2026-04",
+        "model_hash": "sha256:example-model-hash",
+        "prompt_summary": "Generate a short bright synth vocal phrase.",
+        "inference_params": {
+          "seed": 42,
+          "temperature": 0.8
+        },
+        "human_verified": false
+      }
+    }
+  ]
+}

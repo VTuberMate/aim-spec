@@ -1,45 +1,61 @@
 {
   "format": "aim",
   "magic": "AIMPKG1",
-  "version": "1.19.2",
+  "version": "1.20.0",
   "package": {
     "package_id": "example.minimal_web_streaming",
-    "created_at": "2026-04-17T00:00:00Z",
-    "generator": "AIM spec release kit examples 1.0"
+    "title": "Minimal WEB Streaming",
+    "primary_artist": "AIM Examples",
+    "created_at": "2026-04-22T00:00:00Z",
+    "generator": "AIM 1.20.0 repo examples"
   },
   "media": {
-    "duration_ms": 800,
+    "duration_ms": 600,
     "sample_rate": 16000,
     "channels": 1,
-    "alignment_ref": "package_start"
+    "alignment_ref": "package_start",
+    "preview_mix_path": "preview/mix_preview.wav",
+    "preview_mix_variants": [
+      {
+        "path": "preview/mix_preview.wav",
+        "content_type": "audio/wav",
+        "usage": "default"
+      }
+    ]
   },
   "tracks": [
     {
       "track_id": "mix",
-      "label": "Preview Mix",
+      "label": "Main Mix",
       "role": "custom",
       "playback_role": "default_mix",
       "archive_path": "tracks/mix/audio.wav",
+      "preview_path": "preview/mix_preview.wav",
       "content_type": "audio/wav",
-      "size_bytes": 25644,
+      "size_bytes": 19244,
       "sample_rate": 16000,
       "channels": 1,
-      "duration_ms": 800,
-      "preview_path": "tracks/mix/preview.wav",
-      "preview_content_type": "audio/wav",
-      "flags": {
-        "web_preview": true
-      }
+      "duration_ms": 600,
+      "preview_variants": [
+        {
+          "path": "preview/mix_preview.wav",
+          "content_type": "audio/wav",
+          "usage": "default"
+        }
+      ]
     }
   ],
   "assets": [],
   "refs": {},
   "edits": {},
   "web": {
-    "has_track_previews": true,
-    "streaming_hint": "progressive",
-    "index_authority": "manifest"
+    "streaming_mode": "preview_only"
   },
+  "rights": {},
+  "profiles": [
+    "aim.consumer_delivery.v1",
+    "aim.web_preview.basic.v1"
+  ],
   "capabilities": [
     "web_streaming"
   ],

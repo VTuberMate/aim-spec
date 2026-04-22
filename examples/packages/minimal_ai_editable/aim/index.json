@@ -1,9 +1,8 @@
 {
-  "manifest_version": "1.19.2",
-  "title": "Minimal AI Editable Example",
-  "duration_ms": 700,
-  "track_count": 2,
-  "capabilities": [
-    "ai_editable"
+  "title": "Minimal AI Editable",
+  "primary_artist": "AIM Examples",
+  "profiles": [
+    "aim.consumer_delivery.v1",
+    "aim.ai_editable.basic.v1"
   ]
 }

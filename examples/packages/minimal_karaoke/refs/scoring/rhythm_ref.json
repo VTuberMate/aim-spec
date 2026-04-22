@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "target_track_id": "lead_vocal",
+  "timebase": "ms",
+  "generator": "aim-example",
+  "method": "manual",
+  "human_verified": true,
+  "generated_at": "2026-04-22T00:00:00Z",
+  "anchors": [
+    {
+      "t_ms": 0
+    },
+    {
+      "t_ms": 300
+    }
+  ]
+}

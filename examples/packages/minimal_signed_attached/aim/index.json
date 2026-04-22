@@ -1,0 +1,10 @@
+{
+  "title": "Minimal Signed Attached",
+  "primary_artist": "AIM Examples",
+  "profiles": [
+    "aim.consumer_delivery.v1",
+    "aim.disclosure_ready.v1",
+    "aim.c2pa.attached.v1",
+    "aim.signed.v1"
+  ]
+}
