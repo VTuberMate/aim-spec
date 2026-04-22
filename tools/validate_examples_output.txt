@@ -1,4 +1,7 @@
-OK: minimal_ai_editable
-OK: minimal_karaoke
-OK: minimal_multitrack
-OK: minimal_web_streaming
+[OK]   minimal_ai_editable
+[OK]   minimal_disclosure_ready_ai_generated
+[OK]   minimal_disclosure_ready_no_ai
+[OK]   minimal_karaoke
+[OK]   minimal_multitrack
+[OK]   minimal_signed_attached
+[OK]   minimal_web_streaming
