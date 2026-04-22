@@ -1,12 +1,15 @@
 # Roadmap
 
 ## Current focus
-- publish the AIM 1.19.2 specification repository
-- collect feedback on clarity, conformance, and examples
-- stabilize example package patterns
+
+- publish the AIM 1.20.0 specification repository update
+- collect feedback on clarity, conformance, disclosure-ready profiles, and examples
+- stabilize 1.20 example package patterns and profile usage
 
 ## Next likely steps
-- publish a minimal validator or reference checker
-- publish a converter alpha once it can reliably create valid AIM packages
-- publish a player alpha once it can open the minimal package loop
+
+- expand the non-normative example checker toward more 1.20 profile coverage
+- publish a minimal validator or reference validator once the 1.20 package loop is stable
+- publish converter alphas once they can reliably create valid 1.20 AIM packages
+- publish a player or inspection alpha once it can open the minimal disclosure-ready loop
 - consider errata only if needed; avoid unnecessary scope growth

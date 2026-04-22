@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "ai_involvement": "ai",
+  "nodes": [
+    {
+      "node_id": "n_ai_mix",
+      "type": "ai_generated",
+      "model_hash": "sha256:example-model-hash",
+      "prompt_summary": "Generate a short bright synth vocal phrase.",
+      "is_training_input": false
+    }
+  ]
+}

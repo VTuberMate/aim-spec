@@ -1,0 +1,8 @@
+{
+  "title": "Minimal Disclosure Ready (No AI)",
+  "primary_artist": "AIM Examples",
+  "profiles": [
+    "aim.consumer_delivery.v1",
+    "aim.disclosure_ready.v1"
+  ]
+}

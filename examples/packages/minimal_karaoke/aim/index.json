@@ -1,10 +1,8 @@
 {
-  "manifest_version": "1.19.2",
-  "title": "Minimal Karaoke Example",
-  "duration_ms": 1000,
-  "score_target_track_id": "lead",
-  "track_count": 1,
-  "capabilities": [
-    "karaoke_scoring"
+  "title": "Minimal Karaoke",
+  "primary_artist": "AIM Examples",
+  "profiles": [
+    "aim.consumer_delivery.v1",
+    "aim.karaoke.basic.v1"
   ]
 }

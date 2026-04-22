@@ -1,7 +1,7 @@
 {
-  "manifest_version": "1.19.2",
-  "title": "Minimal Multitrack Example",
-  "duration_ms": 600,
-  "track_count": 1,
-  "capabilities": []
+  "title": "Minimal Multitrack",
+  "primary_artist": "AIM Examples",
+  "profiles": [
+    "aim.consumer_delivery.v1"
+  ]
 }

@@ -1,20 +1,24 @@
 # Release Checklist
 
-## Required before public launch
-- [x] choose and add a root `LICENSE`
-- [x] confirm repository name and description
-- [x] review `spec/AIM_1.19.2.md`
-- [x] verify bundled examples still match the released spec
-- [x] replace maintainer/contact details (`hello@vtubermate.com`, `security@vtubermate.com`)
-- [x] upload release notes for `v1.19.2`
-- [x] add repository topics
-- [ ] enable Discussions if desired
-- [ ] enable private security reporting if desired
+## Pre-release
 
-## Nice to have
-- [ ] pin an issue for roadmap / scope
-- [ ] add a simple validator status note
-- [ ] add badges after the repo is public
-- [ ] add a future implementations section once tool repos exist
+- [ ] `spec/AIM_1.20.0.md` reviewed and marked Final
+- [ ] `README.md` updated to point to AIM 1.20.0
+- [ ] `CHANGELOG.md` updated with 1.20.0 entry
+- [ ] `RELEASE_NOTES_v1.20.0.md` added
+- [ ] `FAQ.md`, `ROADMAP.md`, and `VERSIONING.md` refreshed
+- [ ] `examples/README.md` updated for 1.20 packages
+- [ ] all bundled example packages open and pass the non-normative checker
+- [ ] `tools/validate_examples_output.txt` regenerated from the current repository contents
 
-- [x] add final license files (`LICENSE`, `LICENSES.md`, `LICENSE-CC-BY-4.0.txt`, `LICENSE-Apache-2.0.txt`)
+## Announcement materials
+
+- [ ] `announcements/github_release_v1.20.0.md` reviewed
+- [ ] `announcements/launch_post_short.md` reviewed
+- [ ] `announcements/launch_post_long.md` reviewed
+
+## Final release step
+
+- [ ] create repository tag `v1.20.0`
+- [ ] publish GitHub release notes using `announcements/github_release_v1.20.0.md`
+- [ ] verify the repository landing page points to `spec/AIM_1.20.0.md`

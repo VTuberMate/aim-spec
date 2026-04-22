@@ -1,5 +1,5 @@
-Publishing the AIM spec repo now.
+Publishing AIM 1.20.0 now.
 
-AIM = Audio Interchange for Music: an open package format for scorable karaoke, AI-editable audio, and WEB multi-track playback.
+AIM = Attribution & Ingestion Manifest for Music: an open package format for scorable karaoke, AI-editable audio, WEB multi-track playback, and disclosure-ready downstream workflows.
 
-This is a spec-first release with examples and repo materials. Tools will follow after the minimum converter → package → player loop is stable.
+This remains a spec-first release with examples and repo materials. Reference tools can follow once the minimum 1.20 package loop is stable.

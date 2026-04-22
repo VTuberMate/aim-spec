@@ -2,26 +2,23 @@
   "version": 1,
   "nodes": [
     {
-      "id": "node_original",
+      "id": "n_source",
       "type": "track",
-      "track_id": "original"
+      "track_id": "source_vocal"
     },
     {
-      "id": "node_tuned",
+      "id": "n_edit",
       "type": "derived_track",
-      "track_id": "tuned",
+      "track_id": "edited_vocal",
       "derived_from": [
-        "node_original"
+        "n_source"
       ],
-      "model": "demo-model",
-      "model_version": "0.1"
-    }
-  ],
-  "edges": [
-    {
-      "from": "node_original",
-      "to": "node_tuned",
-      "kind": "derived_from"
+      "process": {
+        "kind": "manual_edit",
+        "tool": "aim-example-editor",
+        "tool_version": "0.1",
+        "human_verified": true
+      }
     }
   ]
 }

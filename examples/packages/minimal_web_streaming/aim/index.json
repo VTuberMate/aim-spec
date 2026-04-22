@@ -1,9 +1,8 @@
 {
-  "manifest_version": "1.19.2",
-  "title": "Minimal Web Streaming Example",
-  "duration_ms": 800,
-  "track_count": 1,
-  "capabilities": [
-    "web_streaming"
+  "title": "Minimal WEB Streaming",
+  "primary_artist": "AIM Examples",
+  "profiles": [
+    "aim.consumer_delivery.v1",
+    "aim.web_preview.basic.v1"
   ]
 }
